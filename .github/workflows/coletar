@@ -1,0 +1,53 @@
+name: Coletar tarifário
+
+on:
+  schedule:
+    # 10:00 UTC = 07:00 em Brasília. Dias 1, 15 e 28-31 (o script abaixo filtra o último dia).
+    - cron: "0 10 1,15,28-31 * *"
+  workflow_dispatch: # permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verificar se hoje é dia de coleta (início, meio ou fim do mês)
+        id: dia
+        run: |
+          HOJE=$(date -u +%d)
+          AMANHA=$(date -u -d tomorrow +%d)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$HOJE" = "01" ] || [ "$HOJE" = "15" ] || [ "$AMANHA" = "01" ]; then
+            echo "rodar=sim" >> "$GITHUB_OUTPUT"
+          else
+            echo "Hoje ($HOJE) não é dia de coleta."
+            echo "rodar=nao" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.dia.outputs.rodar == 'sim'
+
+      - uses: actions/setup-python@v5
+        if: steps.dia.outputs.rodar == 'sim'
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        if: steps.dia.outputs.rodar == 'sim'
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Coletar preços
+        if: steps.dia.outputs.rodar == 'sim'
+        run: python coletor.py
+
+      - name: Salvar dados no repositório
+        if: steps.dia.outputs.rodar == 'sim'
+        run: |
+          git config user.name "coletor-tarifario[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          git add dados/ docs/dados.json
+          git commit -m "Coleta de tarifário $(date -u +%Y-%m-%d)" || echo "Sem mudanças"
+          git push
