@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarifário de Atrações</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --tx:#1d2430; --mut:#6b7380; --ln:#e3e6eb; --up:#c0392b; --down:#1e8449; --acc:#1f5fbf; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--tx); }
+  header { padding:24px 32px 8px; }
+  h1 { margin:0; font-size:22px; }
+  .sub { color:var(--mut); font-size:13px; margin-top:4px; }
+  .filtros { display:flex; gap:12px; flex-wrap:wrap; padding:12px 32px; }
+  label { font-size:12px; color:var(--mut); display:flex; flex-direction:column; gap:4px; }
+  select { padding:7px 10px; border:1px solid var(--ln); border-radius:6px; background:#fff; font-size:14px; min-width:180px; }
+  main { padding:8px 32px 40px; display:grid; gap:20px; }
+  .card { background:var(--card); border:1px solid var(--ln); border-radius:10px; padding:18px 20px; }
+  .card h2 { margin:0 0 12px; font-size:15px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { text-align:left; font-weight:600; color:var(--mut); font-size:12px; border-bottom:1px solid var(--ln); padding:8px 6px; }
+  td { padding:8px 6px; border-bottom:1px solid var(--ln); font-variant-numeric:tabular-nums; }
+  td.num, th.num { text-align:right; }
+  .up { color:var(--up); } .down { color:var(--down); } .mut { color:var(--mut); }
+  .chip { display:inline-block; padding:2px 8px; border-radius:10px; font-size:12px; background:#fdecea; color:var(--up); }
+  a { color:var(--acc); }
+  #grafico { max-height:380px; }
+  .vazio { color:var(--mut); padding:20px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tarifário de Atrações</h1>
+  <div class="sub" id="atualizado">Carregando…</div>
+</header>
+
+<div class="filtros">
+  <label>Atração <select id="fAtracao"></select></label>
+  <label>Data de visita consultada <select id="fRegra"></select></label>
+</div>
+
+<main>
+  <section class="card">
+    <h2>Preços da última coleta <span class="mut" style="font-weight:400">· variação contra a coleta anterior</span></h2>
+    <div id="tabela"></div>
+  </section>
+  <section class="card">
+    <h2>Evolução dos preços <span class="mut" style="font-weight:400">· escolha uma atração para ver cada ingresso</span></h2>
+    <canvas id="grafico"></canvas>
+  </section>
+  <section class="card">
+    <h2>Problemas na última coleta</h2>
+    <div id="erros"></div>
+  </section>
+</main>
+
+<script>
+const ROTULO = r => ({ "+7":"Daqui a 7 dias", "+30":"Daqui a 30 dias", "segunda":"Próxima segunda", "terca":"Próxima terça",
+  "quarta":"Próxima quarta", "quinta":"Próxima quinta", "sexta":"Próxima sexta", "sabado":"Próximo sábado", "domingo":"Próximo domingo" }[r]
+  || (r.startsWith("+") ? `Daqui a ${r.slice(1)} dias` : r));
+const brl = v => v.toLocaleString("pt-BR", { style:"currency", currency:"BRL" });
+const fmtData = s => s ? s.slice(0,10).split("-").reverse().join("/") : "";
+let dados = [], grafico;
+
+fetch("dados.json?" + Date.now()).then(r => r.json()).then(j => {
+  dados = j.registros;
+  document.getElementById("atualizado").textContent = "Última coleta: " + j.atualizado_em.replace(/^(\d{4})-(\d\d)-(\d\d)/, "$3/$2/$1");
+  const atr = [...new Set(dados.map(d => d.atracao))].sort();
+  const regras = [...new Set(dados.map(d => d.antecedencia))].filter(r => r !== "sem data");
+  fAtracao.innerHTML = `<option value="">Todas</option>` + atr.map(a => `<option>${a}</option>`).join("");
+  fRegra.innerHTML = regras.map(r => `<option value="${r}">${ROTULO(r)}</option>`).join("");
+  fAtracao.onchange = fRegra.onchange = render;
+  render();
+}).catch(() => document.getElementById("atualizado").textContent = "Ainda não há dados. Rode o workflow uma vez pela aba Actions.");
+
+function render() {
+  const a = fAtracao.value, r = fRegra.value;
+  const casa = d => d.antecedencia === r || d.antecedencia === "sem data";
+  const ok = dados.filter(d => d.status === "ok" && casa(d) && (!a || d.atracao === a));
+  const coletas = [...new Set(dados.map(d => d.data_coleta))].sort();
+  const ultima = coletas.at(-1), anterior = coletas.at(-2);
+
+  // Tabela
+  const chave = d => d.atracao + "|" + d.tipo_ingresso;
+  const ant = new Map(ok.filter(d => d.data_coleta === anterior).map(d => [chave(d), +d.preco]));
+  const atuais = ok.filter(d => d.data_coleta === ultima).sort((x,y) => x.atracao.localeCompare(y.atracao) || x.preco - y.preco);
+  tabela.innerHTML = atuais.length ? `<table><tr><th>Atração</th><th>Ingresso</th><th>Visita em</th><th class="num">Preço</th><th class="num">Variação</th><th></th></tr>` +
+    atuais.map(d => {
+      const p = +d.preco, q = ant.get(chave(d));
+      let v = `<span class="mut">—</span>`;
+      if (q) { const pct = (p - q) / q * 100; v = Math.abs(pct) < 0.05 ? `<span class="mut">0%</span>` :
+        `<span class="${pct > 0 ? "up" : "down"}">${pct > 0 ? "▲" : "▼"} ${Math.abs(pct).toFixed(1)}%</span>`; }
+      return `<tr><td>${d.atracao}</td><td>${d.tipo_ingresso}</td><td>${d.data_visita ? fmtData(d.data_visita) : '<span class="mut">qualquer data</span>'}</td><td class="num">${brl(p)}</td><td class="num">${v}</td><td><a href="${d.url}" target="_blank">site</a></td></tr>`;
+    }).join("") + `</table>` : `<div class="vazio">Sem preços para esse filtro na última coleta.</div>`;
+
+  // Gráfico: uma linha por atração + ingresso (menor preço por coleta)
+  const series = new Map();
+  ok.forEach(d => { const k = a ? d.tipo_ingresso : d.atracao + " (menor preço)"; if (!series.has(k)) series.set(k, {}); const s = series.get(k);
+    s[d.data_coleta] = Math.min(s[d.data_coleta] ?? Infinity, +d.preco); });
+  const cores = ["#1f5fbf","#e67e22","#16a085","#8e44ad","#c0392b","#2c3e50","#d4ac0d","#7f8c8d"];
+  const top = [...series.entries()].slice(0, 16);
+  grafico?.destroy();
+  grafico = new Chart(document.getElementById("grafico"), {
+    type: "line",
+    data: { labels: coletas.map(fmtData), datasets: top.map(([k, s], i) => ({ label:k, data: coletas.map(c => s[c] ?? null),
+      borderColor: cores[i % cores.length], backgroundColor: cores[i % cores.length], spanGaps:true, tension:.2, pointRadius:3 })) },
+    options: { responsive:true, maintainAspectRatio:false, interaction:{ mode:"index", intersect:false },
+      plugins:{ tooltip:{ callbacks:{ label: c => `${c.dataset.label}: ${brl(c.parsed.y)}` } }, legend:{ position:"bottom" } },
+      scales:{ y:{ ticks:{ callback: v => brl(v) } } } }
+  });
+  document.getElementById("grafico").parentElement.style.height = "440px";
+
+  // Erros
+  const err = dados.filter(d => d.data_coleta === ultima && d.status !== "ok" && (!a || d.atracao === a));
+  const errVistos = new Set();
+  erros.innerHTML = err.length ? `<table><tr><th>Atração</th><th>Visita em</th><th>Status</th><th></th></tr>` +
+    err.filter(d => !errVistos.has(d.atracao + d.status) && errVistos.add(d.atracao + d.status)).map(d => `<tr><td>${d.atracao}</td><td>${fmtData(d.data_visita)}</td><td><span class="chip">${d.status}</span></td><td><a href="${d.url}" target="_blank">site</a></td></tr>`).join("") + `</table>`
+    : `<div class="vazio">Nenhum problema. Todas as atrações retornaram preços.</div>`;
+}
+</script>
+</body>
+</html>

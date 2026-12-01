@@ -1,0 +1,143 @@
+# ============================================================
+# DATAS DE VISITA consultadas em cada coleta
+#   "+30"    -> daqui a 30 dias
+#   "sabado" -> próximo sábado (também: segunda, terca, quarta, quinta, sexta, domingo)
+#   "2027-01-15" -> data fixa
+# ============================================================
+datas_visita:
+  - "quarta"   # dia de semana típico
+  - "sabado"   # fim de semana
+  - "+30"      # compra antecipada (1 mês)
+
+# ============================================================
+# COMO CONFIGURAR UMA ATRAÇÃO
+#   nome, url (uma ou várias páginas)
+#   usa_data: false      -> preço não depende da data (consulta uma vez só)
+#   passos:              -> o que o robô faz antes de ler os preços
+#       - avancar_mes: <botão "próximo mês">   (clicado só se a data cair em outro mês)
+#       - clicar: <elemento>                   (falha se não achar)
+#       - clicar_se_existir: <elemento>        (ex.: aceitar cookies)
+#       - esperar: 3000                        (milissegundos)
+#   item / tipo / preco  -> seletores do card de ingresso (opcional; sem eles a leitura é automática)
+#   tipo_fixo            -> nome fixo para o ingresso
+#   ativo: false         -> pausa a atração
+#
+# Marcadores de data nos passos/URL:
+#   {dia} 5 | {dia2} 05 | {mes} 12 | {mes2} 12 | {mes0} 11 (mês começando em 0)
+#   {ano} 2026 | {data} conforme formato_data | {ts} data em milissegundos
+#
+# Teste uma atração sem gravar:  python coletor.py snowland
+# ============================================================
+
+atracoes:
+
+  # ---------- Preço não depende da data ----------
+  - nome: Parque do Caracol
+    url: https://www.parquecaracol.com.br/pt/comprar-ingresso
+    usa_data: false
+
+  - nome: Pé da Cascata (Banho de Floresta)
+    url: https://brockerturismo.com.br/lp/tour-pe-da-cascata-canela/servicos/passeios-tours/tour-pe-da-cascata-do-caracol-banho-de-floresta
+    usa_data: false
+    tipo_fixo: Banho de Floresta (a partir de)
+
+  # ---------- Gramado Parks (mesma loja) ----------
+  - nome: Snowland
+    url: https://ingressos.snowland.com.br/
+    passos: &gpk
+      - avancar_mes: 'button:has-text("▶")'
+      - clicar: 'button:text-is("{dia}")'
+      - clicar: 'button:has-text("PROCURAR INGRESSOS")'
+      - esperar: 3000
+
+  - nome: Acquamotion
+    url: https://ingresso.acquamotion.com.br/
+    passos: *gpk
+
+  # ---------- Lojas "vitrine" (mesma plataforma) ----------
+  - nome: Skyglass
+    url:
+      - https://lojaskyglasscanela.com.br/produto/vitrine/plataforma
+      - https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado
+    passos: &vitrine
+      - avancar_mes: "a.ui-datepicker-next"
+      - clicar: 'td[data-handler="selectDay"][data-month="{mes0}"][data-year="{ano}"] a:text-is("{dia}")'
+      - esperar: 2500
+    item: &vitrine_item ".js-produto"
+    tipo: &vitrine_tipo "h4"
+    preco: &vitrine_preco ".product-single-selecionar-quantidade-item-preco"
+
+  - nome: Space Adventure
+    url:
+      - https://ecommerce.spaceadventure.com.br/produto/vitrine/space-avulso-canela
+      - https://ecommerce.spaceadventure.com.br/produto/vitrine/combo-space-planetario
+      - https://ecommerce.spaceadventure.com.br/produto/vitrine/planetario-avulso-canela
+    passos: *vitrine
+    item: *vitrine_item
+    tipo: *vitrine_tipo
+    preco: *vitrine_preco
+
+  - nome: Olivas de Gramado
+    url:
+      - https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos
+      - https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos_Promocoes
+    passos: *vitrine
+    item: *vitrine_item
+    tipo: *vitrine_tipo
+    preco: *vitrine_preco
+
+  - nome: Mini Mundo
+    url: https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo
+    passos: *vitrine
+    item: *vitrine_item
+    tipo: *vitrine_tipo
+    preco: *vitrine_preco
+
+  # ---------- Calendários próprios ----------
+  - nome: Mundo a Vapor
+    url: https://ingresso.mundoavapor.com.br/
+    formato_data: "%Y%m%d"
+    passos:
+      - avancar_mes: "th.next"
+      - clicar: "td.D{data}"
+      - clicar: 'button:has-text("Escolher ingressos")'
+      - esperar: 3000
+
+  - nome: NBA Park
+    url: https://www.ingressosnbaparkgramado.com.br/
+    passos:
+      - avancar_mes: 'button[ng-click="move(1)"]'
+      - clicar: 'button:has(span:text-is("{dia2}"):not(.text-muted))'
+      - clicar: "text=Procurar Ingresso"
+      - esperar: 4000
+    item: ".action-shopping"
+    tipo: "label"
+    preco: '[id^="valor"]'
+
+  # ---------- Plataforma Planne (preço do dia aparece no calendário) ----------
+  - nome: Terra Mágica Florybal
+    url: https://ingresso.parqueterramagicaflorybal.com.br/passaporte-terra-magica-florybal
+    passos: &planne
+      - clicar: "text=Selecione uma data"
+      - avancar_mes: 'button[aria-label="next-month-year"]'
+      - esperar: 1500
+    item: 'button[data-timestamp="{ts}"]'
+    preco: "span > span:nth-child(2)"
+    tipo_fixo: Passaporte (inteira)
+
+  - nome: Alpen Park
+    # NÃO TESTADO: a loja não abriu no ambiente de desenvolvimento. Mesma plataforma da Florybal.
+    url: https://loja.alpenpark.com.br/passaporte-alpen-park-pessoas-acima-de-13m
+    passos: *planne
+    item: 'button[data-timestamp="{ts}"]'
+    preco: "span > span:nth-child(2)"
+    tipo_fixo: Passaporte (acima de 1,30 m)
+
+  # ---------- Sem configuração específica (leitura automática) ----------
+  - nome: Bondinhos Aéreos Canela
+    # NÃO TESTADO: o site não abriu no ambiente de desenvolvimento.
+    url: https://bondinhos.experiencias.com.br/
+
+  - nome: Le Jardin (Lavandas)
+    # O site exige verificação anti-robô (Cloudflare); é provável que apareça em "Problemas".
+    url: https://www.lavandas.com.br/
