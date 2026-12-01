@@ -1,0 +1,165 @@
+data_coleta,antecedencia,data_visita,atracao,tipo_ingresso,preco,url,status
+2026-12-01 17:28,sem data,,Parque do Caracol,Bilhete Caracol + Encaracolada - Inteira,189.90,https://www.parquecaracol.com.br/pt/comprar-ingresso,ok
+2026-12-01 17:28,sem data,,Parque do Caracol,Bilhete Caracol + Encaracolada - Meia,122.00,https://www.parquecaracol.com.br/pt/comprar-ingresso,ok
+2026-12-01 17:28,sem data,,Parque do Caracol,Bilhete Caracol + Corajoso - Inteira,179.90,https://www.parquecaracol.com.br/pt/comprar-ingresso,ok
+2026-12-01 17:28,sem data,,Parque do Caracol,Bilhete Caracol + Corajoso - Meia,112.00,https://www.parquecaracol.com.br/pt/comprar-ingresso,ok
+2026-12-01 17:28,sem data,,Parque do Caracol,Bilhete Caracol + Corajoso + Encaracolada + Ousado - Inteira,539.90,https://www.parquecaracol.com.br/pt/comprar-ingresso,ok
+2026-12-01 17:28,sem data,,Parque do Caracol,Bilhete Caracol + Corajoso + Encaracolada + Ousado - Meia,472.00,https://www.parquecaracol.com.br/pt/comprar-ingresso,ok
+2026-12-01 17:28,sem data,,Pé da Cascata (Banho de Floresta),,,https://brockerturismo.com.br/lp/tour-pe-da-cascata-canela/servicos/passeios-tours/tour-pe-da-cascata-do-caracol-banho-de-floresta,sem_precos
+2026-12-01 17:28,quarta,2026-12-02,Snowland,Pacotes Especiais,265.00,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Snowland,INGRESSOS,164.50,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Snowland,MEIA-ENTRADA,164.50,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Snowland,MORADOR,98.70,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Snowland,Pacotes Especiais,265.00,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Snowland,INGRESSOS,164.50,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Snowland,MEIA-ENTRADA,164.50,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Snowland,MORADOR,98.70,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Snowland,Pacotes Especiais,265.00,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Snowland,INGRESSOS,164.50,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Snowland,MEIA-ENTRADA,164.50,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Snowland,MORADOR,98.70,https://ingressos.snowland.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Acquamotion,,,https://ingresso.acquamotion.com.br/,"erro: não encontrei 'button:text-is(""2"")' (data indisponível ou layout mudou)"
+2026-12-01 17:28,sabado,2026-12-05,Acquamotion,INGRESSOS,129.50,https://ingresso.acquamotion.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Acquamotion,Pacotes Especiais,265.00,https://ingresso.acquamotion.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Acquamotion,MORADOR,77.70,https://ingresso.acquamotion.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Acquamotion,MEIA ENTRADA,77.70,https://ingresso.acquamotion.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Acquamotion,INGRESSOS,129.50,https://ingresso.acquamotion.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Acquamotion,Pacotes Especiais,265.00,https://ingresso.acquamotion.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Acquamotion,MORADOR,77.70,https://ingresso.acquamotion.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Acquamotion,MEIA ENTRADA,77.70,https://ingresso.acquamotion.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Skyglass,ENTRADA ADULTO BILHETERIA,165.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,quarta,2026-12-02,Skyglass,ENTRADA SÊNIOR BILHETERIA,82.50,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,quarta,2026-12-02,Skyglass,ENTRADA KIDS BILHETERIA,82.50,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,quarta,2026-12-02,Skyglass,INGRESSO GAÚCHO 2º FASE - ENTRADA PLATAFORMA BAIXA,65.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,quarta,2026-12-02,Skyglass,,,https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado,"erro: não encontrei 'td[data-handler=""selectDay""][data-month=""11""][data-year=""2026""] a:text-is(""2"")' (data"
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,ENTRADA ADULTO,145.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,ENTRADA SÊNIOR BAIXA ANTECIPADO (60 ANOS OU +),82.50,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,ENTRADA KIDS BAIXA ANTECIPADO (6 A 12 ANOS),82.50,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,PROMO ANTECIPADA - ENTRADA ADULTO BAIXA,130.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,INGRESSO GAÚCHO 2º FASE - ENTRADA PLATAFORMA BAIXA,65.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,COMBO FAMILIAR 4 PESSOAS - ENTRADA ADULTO ANTECIPADO,350.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,COMBO FAMILIAR 3 PESSOAS - ENTRADA ADULTO ANTECIPADO,324.99,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,PASSAPORTE COMBO ENTRADA + ABUSADO ADT BAIXA ANT,215.00,https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,PASSAPORTE COMBO - ENTRADA + ABUSADO SÊNIOR(60 ANOS OU +),117.50,https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,PASSAPORTE COMBO - ENTRADA + ABUSADO KIDS BAIXA (6 A 12 ANOS),117.50,https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado,ok
+2026-12-01 17:28,sabado,2026-12-05,Skyglass,PROMO COMPLETÃO ENTRADA + ABUSADO ADULTO BAIXA,179.00,https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,ENTRADA ADULTO,165.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,ENTRADA SÊNIOR ALTA ANTECIPADO (60 ANOS OU +),90.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,ENTRADA KIDS ALTA (6 A 12 ANOS),90.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,INGRESSO GAÚCHO 2º FASE - ENTRADA PLATAFORMA ALTA,90.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,PROMO ANTECIPADA - ENTRADA ADULTO ALTA,140.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,COMBO FAMILIAR 4 PESSOAS - ENTRADA ADULTO ANTECIPADO,350.00,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,COMBO FAMILIAR 3 PESSOAS - ENTRADA ADULTO ANTECIPADO,324.99,https://lojaskyglasscanela.com.br/produto/vitrine/plataforma,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,PASSAPORTE COMBO - ENTRADA + ABUSADO ADULTO,245.00,https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,PASSAPORTE COMBO - ENTRADA + ABUSADO SÊNIOR (60 ANOS OU +),130.00,https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,PASSAPORTE COMBO - ENTRADA+ABUSADO KIDS (6 ATÉ 12 ANOS),130.00,https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado,ok
+2026-12-01 17:28,+30,2026-12-31,Skyglass,PROMO COMPLETÃO ENTRADA + ABUSADO ADULTO ALTA,189.00,https://lojaskyglasscanela.com.br/produto/vitrine/comboplataformaabusado,ok
+2026-12-01 17:28,quarta,2026-12-02,Space Adventure,INGRESSO SPACE ADVENTURE INTEIRA,119.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/space-avulso-canela,ok
+2026-12-01 17:28,quarta,2026-12-02,Space Adventure,INGRESSO SPACE ADVENTURE ESPECIAL,79.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/space-avulso-canela,ok
+2026-12-01 17:28,quarta,2026-12-02,Space Adventure,COMBO SPACE + PLANETÁRIO,149.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/combo-space-planetario,ok
+2026-12-01 17:28,quarta,2026-12-02,Space Adventure,COMBO SPACE + PLANETÁRIO ESPECIAL,99.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/combo-space-planetario,ok
+2026-12-01 17:28,quarta,2026-12-02,Space Adventure,INGRESSO PLANETÁRIO INTEIRA,89.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/planetario-avulso-canela,ok
+2026-12-01 17:28,quarta,2026-12-02,Space Adventure,INGRESSO PLANETÁRIO ESPECIAL,59.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/planetario-avulso-canela,ok
+2026-12-01 17:28,sabado,2026-12-05,Space Adventure,INGRESSO SPACE ADVENTURE INTEIRA,99.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/space-avulso-canela,ok
+2026-12-01 17:28,sabado,2026-12-05,Space Adventure,INGRESSO SPACE ADVENTURE ESPECIAL,69.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/space-avulso-canela,ok
+2026-12-01 17:28,sabado,2026-12-05,Space Adventure,COMBO SPACE + PLANETÁRIO,129.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/combo-space-planetario,ok
+2026-12-01 17:28,sabado,2026-12-05,Space Adventure,COMBO SPACE + PLANETÁRIO ESPECIAL,89.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/combo-space-planetario,ok
+2026-12-01 17:28,sabado,2026-12-05,Space Adventure,INGRESSO PLANETÁRIO INTEIRA,69.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/planetario-avulso-canela,ok
+2026-12-01 17:28,sabado,2026-12-05,Space Adventure,INGRESSO PLANETÁRIO ESPECIAL,49.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/planetario-avulso-canela,ok
+2026-12-01 17:28,+30,2026-12-31,Space Adventure,INGRESSO SPACE ADVENTURE INTEIRA,99.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/space-avulso-canela,ok
+2026-12-01 17:28,+30,2026-12-31,Space Adventure,INGRESSO SPACE ADVENTURE ESPECIAL,69.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/space-avulso-canela,ok
+2026-12-01 17:28,+30,2026-12-31,Space Adventure,COMBO SPACE + PLANETÁRIO,129.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/combo-space-planetario,ok
+2026-12-01 17:28,+30,2026-12-31,Space Adventure,COMBO SPACE + PLANETÁRIO ESPECIAL,89.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/combo-space-planetario,ok
+2026-12-01 17:28,+30,2026-12-31,Space Adventure,INGRESSO PLANETÁRIO INTEIRA,69.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/planetario-avulso-canela,ok
+2026-12-01 17:28,+30,2026-12-31,Space Adventure,INGRESSO PLANETÁRIO ESPECIAL,49.90,https://ecommerce.spaceadventure.com.br/produto/vitrine/planetario-avulso-canela,ok
+2026-12-01 17:28,quarta,2026-12-02,Olivas de Gramado,INGRESSO ADULTO,149.00,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,quarta,2026-12-02,Olivas de Gramado,INGRESSO JOVEM,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,quarta,2026-12-02,Olivas de Gramado,INGRESSO MELHOR IDADE,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,quarta,2026-12-02,Olivas de Gramado,INGRESSO ESTUDANTE,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,quarta,2026-12-02,Olivas de Gramado,INGRESSO PCD,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,quarta,2026-12-02,Olivas de Gramado,INGRESSO ACOMPANHANTE PCD,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,quarta,2026-12-02,Olivas de Gramado,INGRESSO MORADOR (GRAMADO/CANELA),74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,quarta,2026-12-02,Olivas de Gramado,INGRESSO ATÉ AS 13H,109.00,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos_Promocoes,ok
+2026-12-01 17:28,sabado,2026-12-05,Olivas de Gramado,INGRESSO ADULTO,149.00,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,sabado,2026-12-05,Olivas de Gramado,INGRESSO JOVEM,89.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,sabado,2026-12-05,Olivas de Gramado,INGRESSO MELHOR IDADE,89.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,sabado,2026-12-05,Olivas de Gramado,INGRESSO ESTUDANTE,89.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,sabado,2026-12-05,Olivas de Gramado,INGRESSO PCD,89.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,sabado,2026-12-05,Olivas de Gramado,INGRESSO ACOMPANHANTE PCD,89.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,sabado,2026-12-05,Olivas de Gramado,INGRESSO MORADOR (GRAMADO/CANELA),89.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,sabado,2026-12-05,Olivas de Gramado,INGRESSO ATÉ AS 13H,89.00,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos_Promocoes,ok
+2026-12-01 17:28,+30,2026-12-31,Olivas de Gramado,INGRESSO ADULTO,129.00,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,+30,2026-12-31,Olivas de Gramado,INGRESSO JOVEM,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,+30,2026-12-31,Olivas de Gramado,INGRESSO MELHOR IDADE,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,+30,2026-12-31,Olivas de Gramado,INGRESSO ESTUDANTE,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,+30,2026-12-31,Olivas de Gramado,INGRESSO PCD,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,+30,2026-12-31,Olivas de Gramado,INGRESSO ACOMPANHANTE PCD,74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,+30,2026-12-31,Olivas de Gramado,INGRESSO MORADOR (GRAMADO/CANELA),74.50,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos,ok
+2026-12-01 17:28,+30,2026-12-31,Olivas de Gramado,INGRESSO ATÉ AS 13H,89.00,https://loja.olivasdegramado.com.br/produto/vitrine/Ingressos_Promocoes,ok
+2026-12-01 17:28,quarta,2026-12-02,Mini Mundo,2 INGRESSOS ADULTO PROMOCIONAL,256.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,quarta,2026-12-02,Mini Mundo,INGRESSO INTEIRO,156.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,quarta,2026-12-02,Mini Mundo,MEIA-ENTRADA INFANTIL - DE 3 ATÉ 15 ANOS,78.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,quarta,2026-12-02,Mini Mundo,MEIA-ENTRADA SENIOR - ACIMA DE 60 ANOS,78.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,sabado,2026-12-05,Mini Mundo,"INGRESSO PROMOCIONAL - DE R$ 156,00 POR",108.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,sabado,2026-12-05,Mini Mundo,MEIA-ENTRADA INFANTIL - DE 3 ATÉ 15 ANOS,78.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,sabado,2026-12-05,Mini Mundo,MEIA-ENTRADA SENIOR - ACIMA DE 60 ANOS,78.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,+30,2026-12-31,Mini Mundo,"INGRESSO PROMOCIONAL - DE R$ 156,00 POR",108.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,+30,2026-12-31,Mini Mundo,MEIA-ENTRADA INFANTIL - DE 3 ATÉ 15 ANOS,78.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,+30,2026-12-31,Mini Mundo,MEIA-ENTRADA SENIOR - ACIMA DE 60 ANOS,78.00,https://ingressos.minimundo.com.br/produto/vitrine/ingressos-minimundo,ok
+2026-12-01 17:28,quarta,2026-12-02,Mundo a Vapor,Passaporte Adulto Site,129.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Mundo a Vapor,Passaporte Especial,89.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Mundo a Vapor,Vip Passaporte Adulto,159.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Mundo a Vapor,Vip Passaporte Especial,109.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Mundo a Vapor,Passaporte Adulto Site,129.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Mundo a Vapor,Passaporte Especial,89.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Mundo a Vapor,Vip Passaporte Adulto,159.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Mundo a Vapor,Vip Passaporte Especial,109.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Mundo a Vapor,Passaporte Adulto Site,129.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Mundo a Vapor,Passaporte Especial,89.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Mundo a Vapor,Vip Passaporte Adulto,159.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Mundo a Vapor,Vip Passaporte Especial,109.00,https://ingresso.mundoavapor.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,NBA Park,Adulto (+12 anos),279.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,NBA Park,Ingresso DNE,239.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,NBA Park,Kids (04-11 anos),239.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,NBA Park,Melhor Idade (+60 anos),239.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,NBA Park,+ de 12 anos,199.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,NBA Park,04 a 11 anos,124.50,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,NBA Park,+ 60 anos,124.50,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,NBA Park,Cateirinha DNE,124.50,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,NBA Park,Adulto (+12 anos),279.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,NBA Park,Ingresso DNE,239.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,NBA Park,Kids (04-11 anos),239.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,NBA Park,Melhor Idade (+60 anos),239.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,NBA Park,+ de 12 anos,199.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,NBA Park,04 a 11 anos,124.50,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,NBA Park,+ 60 anos,124.50,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,NBA Park,Cateirinha DNE,124.50,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,NBA Park,Adulto (+12 anos),279.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,NBA Park,Ingresso DNE,239.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,NBA Park,Kids (04-11 anos),239.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,NBA Park,Melhor Idade (+60 anos),239.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,NBA Park,+ de 12 anos,199.00,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,NBA Park,04 a 11 anos,124.50,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,NBA Park,+ 60 anos,124.50,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,NBA Park,Cateirinha DNE,124.50,https://www.ingressosnbaparkgramado.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Terra Mágica Florybal,,,https://ingresso.parqueterramagicaflorybal.com.br/passaporte-terra-magica-florybal,erro: não encontrei 'text=Selecione uma data' (data indisponível ou layout mudou)
+2026-12-01 17:28,sabado,2026-12-05,Terra Mágica Florybal,,,https://ingresso.parqueterramagicaflorybal.com.br/passaporte-terra-magica-florybal,sem_precos
+2026-12-01 17:28,+30,2026-12-31,Terra Mágica Florybal,,,https://ingresso.parqueterramagicaflorybal.com.br/passaporte-terra-magica-florybal,sem_precos
+2026-12-01 17:28,quarta,2026-12-02,Alpen Park,,,https://loja.alpenpark.com.br/passaporte-alpen-park-pessoas-acima-de-13m,sem_precos
+2026-12-01 17:28,sabado,2026-12-05,Alpen Park,,,https://loja.alpenpark.com.br/passaporte-alpen-park-pessoas-acima-de-13m,sem_precos
+2026-12-01 17:28,+30,2026-12-31,Alpen Park,,,https://loja.alpenpark.com.br/passaporte-alpen-park-pessoas-acima-de-13m,sem_precos
+2026-12-01 17:28,quarta,2026-12-02,Bondinhos Aéreos Canela,INGRESSO BONDINHOS CANELA,130.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Bondinhos Aéreos Canela,COMBO BONDINHOS + AEROZUUM,170.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Bondinhos Aéreos Canela,COMBO TRÊS ATRAÇÕES! BONDINHOS+AEROZUUM+EAGLE,210.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Bondinhos Aéreos Canela,AEROZUUM,85.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Bondinhos Aéreos Canela,INGRESSO BONDINHOS CANELA,130.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Bondinhos Aéreos Canela,COMBO BONDINHOS + AEROZUUM,170.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Bondinhos Aéreos Canela,COMBO TRÊS ATRAÇÕES! BONDINHOS+AEROZUUM+EAGLE,210.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,sabado,2026-12-05,Bondinhos Aéreos Canela,AEROZUUM,85.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Bondinhos Aéreos Canela,INGRESSO BONDINHOS CANELA,130.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Bondinhos Aéreos Canela,COMBO BONDINHOS + AEROZUUM,170.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Bondinhos Aéreos Canela,COMBO TRÊS ATRAÇÕES! BONDINHOS+AEROZUUM+EAGLE,210.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,+30,2026-12-31,Bondinhos Aéreos Canela,AEROZUUM,85.00,https://bondinhos.experiencias.com.br/,ok
+2026-12-01 17:28,quarta,2026-12-02,Le Jardin (Lavandas),,,https://www.lavandas.com.br/,erro: site bloqueou o acesso automático (verificação anti-robô)
+2026-12-01 17:28,sabado,2026-12-05,Le Jardin (Lavandas),,,https://www.lavandas.com.br/,erro: site bloqueou o acesso automático (verificação anti-robô)
+2026-12-01 17:28,+30,2026-12-31,Le Jardin (Lavandas),,,https://www.lavandas.com.br/,erro: site bloqueou o acesso automático (verificação anti-robô)
