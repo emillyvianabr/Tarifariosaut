@@ -56,7 +56,7 @@
 </main>
 
 <script>
-const ROTULO = r => ({ "+7":"Daqui a 7 dias", "+30":"Daqui a 30 dias", "segunda":"Próxima segunda", "terca":"Próxima terça",
+const ROTULO = r => ({ "+0":"No dia da coleta", "+7":"Daqui a 7 dias", "+30":"Daqui a 30 dias", "segunda":"Próxima segunda", "terca":"Próxima terça",
   "quarta":"Próxima quarta", "quinta":"Próxima quinta", "sexta":"Próxima sexta", "sabado":"Próximo sábado", "domingo":"Próximo domingo" }[r]
   || (r.startsWith("+") ? `Daqui a ${r.slice(1)} dias` : r));
 const brl = v => v.toLocaleString("pt-BR", { style:"currency", currency:"BRL" });

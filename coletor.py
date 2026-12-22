@@ -200,6 +200,8 @@ def coletar_pagina(ctx, cfg, url, agora, regra, d, hoje):
         if cfg.get("loja") == "gramado_parks":
             if f"date={dv}" not in page.url:
                 raise RuntimeError("a loja não aceitou a data de visita pedida")
+            if "Nenhum produto disponível" in page.inner_text("body"):
+                raise RuntimeError("a loja não está vendendo ingresso para esta data")
             linhas = list(dict.fromkeys(ler_gramado_parks(page, d)))
             if not linhas:
                 return [base + ["", "", url, "sem_precos"]]

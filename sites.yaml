@@ -5,9 +5,7 @@
 #   "2027-01-15" -> data fixa
 # ============================================================
 datas_visita:
-  - "quarta"   # dia de semana típico
-  - "sabado"   # fim de semana
-  - "+30"      # compra antecipada (1 mês)
+  - "+0"       # o próprio dia da coleta
 
 # ============================================================
 # COMO CONFIGURAR UMA ATRAÇÃO

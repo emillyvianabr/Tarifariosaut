@@ -2,7 +2,7 @@
 
 Entra nos sites das atrações, consulta os preços para algumas datas de visita e publica um painel comparativo.
 
-**Quando roda:** automaticamente nos dias 1 e 15 e no último dia de cada mês, às 07h (Brasília). Também dá para rodar quando quiser em **Actions → Coletar tarifário → Run workflow**.
+**Quando roda:** automaticamente toda quarta-feira, às 07h (Brasília), consultando o preço do próprio dia. Também dá para rodar quando quiser em **Actions → Coletar tarifário → Run workflow**.
 
 ## Como colocar no ar (uma vez só)
 
@@ -30,7 +30,7 @@ Para testar uma atração sem gravar nada: `python coletor.py snowland` (use par
 
 ## Configurando as atrações (`sites.yaml`)
 
-- **`datas_visita`** define quais datas de visita são consultadas em cada coleta. O padrão é a próxima quarta, o próximo sábado e daqui a 30 dias. Assim a comparação é sempre equivalente, por exemplo "sábado" contra "sábado".
+- **`datas_visita`** define quais datas de visita são consultadas em cada coleta. O padrão é `+0`, o próprio dia da coleta.
 - **Data na URL (preferível):** abra o site, escolha uma data e veja se ela aparece no endereço. Se aparecer, troque a data por `{data}`. Exemplo: `...?date={data}`. Ajuste `formato_data` se o site usar outro formato, como `%d/%m/%Y`.
 - **Data por clique:** quando a data não aparece na URL, use `clicar` com os seletores do calendário. Exemplo: `"[data-date='{data}']"`.
 - **Seletores (`item`, `tipo`, `preco`)** são opcionais. Sem eles, o coletor captura todos os valores em "R$" da página, o que funciona, mas pode trazer valores extras.
@@ -44,5 +44,5 @@ Para testar uma atração sem gravar nada: `python coletor.py snowland` (use par
 ## Observações
 
 - O GitHub pode atrasar execuções agendadas em alguns minutos ou horas em horários de pico.
-- O robô navega como um visitante comum (abre a página, escolhe a data, lê o preço) e não burla verificações anti-robô. Respeite os termos de uso de cada site. A coleta é leve: poucas páginas, 3 vezes por mês.
+- O robô navega como um visitante comum (abre a página, escolhe a data, lê o preço) e não burla verificações anti-robô. Respeite os termos de uso de cada site. A coleta é leve: poucas páginas, 1 vez por semana.
 - Se um site mudar de layout, a atração aparece em "Problemas" e os seletores no `sites.yaml` precisam ser ajustados.
