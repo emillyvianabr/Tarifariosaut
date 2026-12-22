@@ -43,16 +43,13 @@ atracoes:
 
   # ---------- Gramado Parks (mesma loja) ----------
   - nome: Snowland
-    url: https://ingressos.snowland.com.br/
-    passos: &gpk
-      - avancar_mes: 'button:has-text("▶")'
-      - clicar: 'button:text-is("{dia}")'
-      - clicar: 'button:has-text("PROCURAR INGRESSOS")'
-      - esperar: 3000
+    url: https://ingressos.snowland.com.br/produtos?date={data}
+    loja: gramado_parks
 
   - nome: Acquamotion
-    url: https://ingresso.acquamotion.com.br/
-    passos: *gpk
+    # O site às vezes exige verificação anti-robô (Cloudflare); aí aparece em "Problemas".
+    url: https://ingresso.acquamotion.com.br/produtos?date={data}
+    loja: gramado_parks
 
   # ---------- Lojas "vitrine" (mesma plataforma) ----------
   - nome: Skyglass

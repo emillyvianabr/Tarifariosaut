@@ -130,12 +130,62 @@ def extrair(page, cfg, d, fmt):
     return list(dict.fromkeys(linhas))
 
 
+# ---------------------------------------------------------------- lojas Gramado Parks
+def ler_gramado_parks(page, d):
+    """Abre cada produto da loja e lê o preço de cada tipo de ingresso.
+
+    A tela principal só mostra "a partir de R$ ..."; o valor real de cada
+    tipo (adulto, criança...) aparece na janela de seleção de quantidades.
+    """
+    abrir = 'button[\\@click^="openModal("]:visible'
+    combos = 'button[\\@click="openSelector = true"]:visible'
+    page.wait_for_selector(abrir, timeout=20000)
+    endereco = page.url
+    linhas = []
+
+    for i in range(page.locator(abrir).count()):
+        botao = page.locator(abrir).nth(i)
+        produto = re.findall(r"'([^']*)'", botao.get_attribute("@click"))[-1]
+        botao.click()
+        nomes = page.locator('span[x-text="product.name"]:visible')
+        nomes.first.wait_for(timeout=15000)
+        for n in nomes.all():
+            linha = n.locator("xpath=..")
+            preco = linha.locator('span[x-text*="product.price_formatted"]').inner_text()
+            # nome + faixa etária, sem os preços
+            rotulo = limpar(re.sub(r"(De:\s*)?-?\s*R\$\s*[\d.,]+", "", linha.inner_text())).strip(" -")
+            valor = para_float(preco)
+            if valor:
+                linhas.append((limpar(f"{produto} - {rotulo}"), valor))
+        page.goto(endereco, wait_until="domcontentloaded")  # fecha a janela
+        page.wait_for_selector(abrir, timeout=20000)
+        page.wait_for_timeout(1500)
+
+    if page.locator(combos).count():
+        page.locator(combos).first.click()
+        lista = page.locator('[x-show="openSelector"]:visible').first
+        lista.wait_for(timeout=15000)
+        nome = None
+        precos = []
+        for t in (x.strip() for x in lista.inner_text().split("\n") if x.strip()):
+            if t.lower().startswith("combo "):
+                nome, precos = t, []
+            elif t.startswith("R$"):
+                precos.append(para_float(t))
+            elif t.upper() == "SELECIONAR INGRESSOS" and nome and precos:
+                linhas.append((nome, precos[-1]))  # o último é o preço com desconto
+                nome = None
+    return linhas
+
+
 def coletar_pagina(ctx, cfg, url, agora, regra, d, hoje):
     fmt = cfg.get("formato_data", "%Y-%m-%d")
     url = preencher(url, d, fmt)
     dv = d.isoformat() if d else ""
     base = [agora, regra, dv, cfg["nome"]]
     page = ctx.new_page()
+    # pop-up de propaganda que cobre os botões em algumas lojas
+    page.route(re.compile(r"getsitecontrol|getsitectrl"), lambda rota: rota.abort())
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
         try:
@@ -144,9 +194,16 @@ def coletar_pagina(ctx, cfg, url, agora, regra, d, hoje):
             pass
         page.wait_for_timeout(int(cfg.get("espera_inicial", 3000)))
         titulo = page.title().lower()
-        if any(k in titulo for k in ("verificando", "just a moment", "attention required", "verificação")):
+        if any(k in titulo for k in ("um momento", "verificando", "just a moment", "attention required", "verificação")):
             raise RuntimeError("site bloqueou o acesso automático (verificação anti-robô)")
         executar_passos(page, cfg.get("passos"), d, fmt, hoje)
+        if cfg.get("loja") == "gramado_parks":
+            if f"date={dv}" not in page.url:
+                raise RuntimeError("a loja não aceitou a data de visita pedida")
+            linhas = list(dict.fromkeys(ler_gramado_parks(page, d)))
+            if not linhas:
+                return [base + ["", "", url, "sem_precos"]]
+            return [base + [t, f"{v:.2f}", url, "ok"] for t, v in linhas]
         if not cfg.get("item"):
             try:
                 page.wait_for_function("document.body.innerText.includes('R$')", timeout=15000)
